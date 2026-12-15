@@ -5,6 +5,8 @@
 **Live dashboard:** [Olist Operations Dashboard on Tableau Public](https://public.tableau.com/app/profile/vaibhavi.ajila/viz/OlistOperationsAnalytics/OlistOperationsDashboard_)
 **Recommendation memo:** [`memo.pdf`](memo.pdf)
 
+![Olist operations dashboard](dashboard/dashboard.png)
+
 ## Key findings
 
 | # | Finding | Evidence |
